@@ -28,7 +28,7 @@ import (
 )
 
 // Version is the library version.
-const Version = "0.1.1"
+const Version = "0.1.2"
 
 // DefaultBaseURL is the production API root.
 const DefaultBaseURL = "https://www.tincomply.com/api/v1"
