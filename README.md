@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/TINComply/tincomply-api-examples"><img src="https://raw.githubusercontent.com/TINComply/tincomply-api-examples/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
+<p align="center"><a href="https://www.tincomply.com/help-center/api"><img src="https://raw.githubusercontent.com/TINComply/tincomply-go/main/assets/header.svg" alt="TIN Comply Go module: IRS TIN matching, EIN lookup, sanctions screening and address validation" width="100%"></a></p>
 
 <p align="center">
   <a href="https://pkg.go.dev/github.com/TINComply/tincomply-go"><img src="https://img.shields.io/github/v/tag/TINComply/tincomply-go?label=Go&color=008496&logo=go&logoColor=white" alt="Go module version"></a>
@@ -6,7 +6,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-29D96B" alt="MIT license"></a>
 </p>
 
-# tincomply for Go
+# TIN Comply for Go
 
 Official Go client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
 
