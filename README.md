@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/TINComply/tincomply"><img src="https://raw.githubusercontent.com/TINComply/tincomply/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
+<p align="center"><a href="https://github.com/TINComply/tincomply-api-examples"><img src="https://raw.githubusercontent.com/TINComply/tincomply-api-examples/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
 
 <p align="center">
   <a href="https://pkg.go.dev/github.com/TINComply/tincomply-go"><img src="https://img.shields.io/github/v/tag/TINComply/tincomply-go?label=Go&color=008496&logo=go&logoColor=white" alt="Go module version"></a>
@@ -115,7 +115,7 @@ The tests run against a local test server and never call the real API.
 | Java | [tincomply-java](https://github.com/TINComply/tincomply-java) | `com.tincomply:tincomply` |
 | PHP | [tincomply-php](https://github.com/TINComply/tincomply-php) | `composer require tincomply/tincomply` |
 
-Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply](https://github.com/TINComply/tincomply).
+Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply-api-examples](https://github.com/TINComply/tincomply-api-examples).
 
 ## Help
 
